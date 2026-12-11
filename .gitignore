@@ -1,0 +1,8 @@
+# runtime logs
+*.log
+**/sync.log
+
+# local junk
+.DS_Store
+Thumbs.db
+*.tmp

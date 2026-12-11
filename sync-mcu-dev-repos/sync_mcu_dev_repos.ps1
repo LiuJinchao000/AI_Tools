@@ -1,6 +1,5 @@
 # Daily sync for MCU local workspaces.
-# - AD26IDV01_SDK: repo sync
-# - AD25APA04_DEV / AD26APA01_DEV / AD26APA02_DEV: git pull --ff-only
+# - AD26IDV01_SDK / AD25APA04_REPO / AD26APA01_REPO / AD26APA02_REPO: repo sync
 $ErrorActionPreference = "Continue"
 $Python = "C:\Users\jinchao.liu\AppData\Local\Programs\Python\Python310\python.exe"
 $RepoLauncher = "C:\Users\jinchao.liu\bin\repo"
@@ -9,13 +8,13 @@ $LogFile = "E:\AI_Tools\sync-mcu-dev-repos\sync.log"
 $Failed = 0
 
 $RepoWorkspaces = @(
-    "E:\AD26IDV01_SDK"
+    "E:\AD26IDV01_SDK",
+    "E:\AD25APA04_REPO",
+    "E:\AD26APA01_REPO",
+    "E:\AD26APA02_REPO"
 )
 
 $GitWorkspaces = @(
-    "E:\AD25APA04_DEV",
-    "E:\AD26APA01_DEV",
-    "E:\AD26APA02_DEV"
 )
 
 function Write-Log([string]$Message) {
