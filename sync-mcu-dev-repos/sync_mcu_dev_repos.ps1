@@ -1,5 +1,5 @@
 # Daily sync for MCU local workspaces.
-# - AD26IDV01_SDK / AD25APA04_REPO / AD26APA01_REPO / AD26APA02_REPO: repo sync
+# - J6B_AD26IDV01_REPO / J6B_AD26IDV01_CARLA_REPO / J6B_RD25IDV03_REPO / AD25APA04_REPO / AD26APA01_REPO / AD26APA02_REPO: repo sync
 $ErrorActionPreference = "Continue"
 $Python = "C:\Users\jinchao.liu\AppData\Local\Programs\Python\Python310\python.exe"
 $RepoLauncher = "C:\Users\jinchao.liu\bin\repo"
@@ -8,7 +8,9 @@ $LogFile = "E:\AI_Tools\sync-mcu-dev-repos\sync.log"
 $Failed = 0
 
 $RepoWorkspaces = @(
-    "E:\AD26IDV01_SDK",
+    "E:\J6B_AD26IDV01_REPO",
+    "E:\J6B_AD26IDV01_CARLA_REPO",
+    "E:\J6B_RD25IDV03_REPO",
     "E:\AD25APA04_REPO",
     "E:\AD26APA01_REPO",
     "E:\AD26APA02_REPO"
