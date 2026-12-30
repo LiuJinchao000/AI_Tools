@@ -17,7 +17,7 @@ j6：不扫描源码，也不重新生成数据库。
   J6B 的 compile_commands.json 是 scons 编译时写到 mcu_sdk/output/objs/ 的。
   文件夹改名后，文件里的 directory 可能还指着已经不存在的旧路径，clangd 就找不到源文件。
   本命令只把这个 directory 改成当前 mcu_sdk 的路径。
-  文件还不存在时，先执行对应的编译别名（bwq / bzy / bcl），再运行本命令。
+  文件还不存在时，先执行对应的编译别名（bwq / bzy / bcl / bi9），再运行本命令。
 
 用法:
   python gen_compile_commands.py apa apa04
@@ -25,8 +25,9 @@ j6：不扫描源码，也不重新生成数据库。
   python gen_compile_commands.py apa apa01
   python gen_compile_commands.py apa --root E:\\AD25APA04_REPO\\APP
   python gen_compile_commands.py j6 wq
-  python gen_compile_commands.py j6 cl
   python gen_compile_commands.py j6 zy
+  python gen_compile_commands.py j6 cl
+  python gen_compile_commands.py j6 i9
 """
 from __future__ import print_function
 
@@ -89,6 +90,7 @@ J6_ROOTS = {
     "wq": r"E:\J6B_AD26IDV01_REPO\mcu_sdk",
     "zy": r"E:\J6B_RD25IDV03_REPO\mcu_sdk",
     "cl": r"E:\J6B_AD26IDV01_CARLA_REPO\mcu_sdk",
+    "i9": r"E:\J6B_AD26IDV09_REPO\mcu_sdk",
 }
 
 
@@ -307,7 +309,7 @@ def build_parser():
     apa.add_argument("--root", help="APP 根目录，指定后忽略 name")
 
     j6 = sub.add_parser("j6", help="修正 J6B 已有 compile_commands.json 的 directory")
-    j6.add_argument("name", choices=sorted(J6_ROOTS), help="wq / zy / cl")
+    j6.add_argument("name", choices=sorted(J6_ROOTS), help="wq / zy / cl / i9")
     return parser
 
 

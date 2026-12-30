@@ -6,3 +6,6 @@
 .DS_Store
 Thumbs.db
 *.tmp
+__pycache__/
+*.pyc
+sync-mcu-dev-repos/build-stamps/
