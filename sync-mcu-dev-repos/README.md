@@ -1,6 +1,6 @@
 # MCU 开发仓定时同步
 
-每天同步本机七个开发工作区。发版包 FTP 同步仍是旁边的 `sync-mcu-release`。
+工作日同步本机七个开发工作区。发版包 FTP 同步仍是旁边的 `sync-mcu-release`。
 
 ## 目录
 
@@ -36,7 +36,7 @@
 | 项 | 早上 | 晚上 |
 |---|---|---|
 | 任务名 | `SyncMcuSdkGit` | `SyncMcuSdkGitEvening` |
-| 计划 | 每天 08:00 | 每天 18:30 |
+| 计划 | 工作日 08:00 | 工作日 18:30 |
 | 执行 | `E:\AI_Tools\sync-mcu-dev-repos\sync_mcu_dev_repos.cmd` | 同上，参数 `build` |
 | 做什么 | 同步、切分支、更新 clangd 数据库 | 同步、切分支、编译 J6B，再更新 clangd 数据库 |
 | 运行身份 | `jinchao.liu`（需登录，锁屏可） | 同上 |

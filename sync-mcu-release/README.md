@@ -9,10 +9,10 @@
 | 项 | 值 |
 |---|---|
 | 任务名 | `SyncMcuRelease` |
-| 计划 | 每天 19:00，从 2026-12-02 起 |
+| 计划 | 工作日 19:00 |
 | 执行 | `E:\AI_Tools\sync-mcu-release\sync_mcu_release.cmd` |
 | 运行身份 | `jinchao.liu`，需要处于登录状态，锁屏可以 |
-| 错过时刻 | 19:00 时电脑在睡眠，醒来后会补跑 |
+| 错过时刻 | 工作日 19:00 时电脑在睡眠，醒来后会补跑 |
 
 查看或马上跑一次：
 
@@ -27,7 +27,7 @@ schtasks /Run /TN SyncMcuRelease
 
 ## 发版之后立刻跑
 
-三个工程的发版说明 `.cursor/skills/mcu-release/SKILL.md` 在「同步到本地」一节约定：飞书发版行写完、且软件包列是 FTP 地址时，执行上面的 cmd。FTP 上还没有这次的目录就跳过，交给当天 19:00 补。
+三个工程的发版说明 `.cursor/skills/mcu-release/SKILL.md` 在「同步到本地」一节约定：飞书发版行写完、且软件包列是 FTP 地址时，执行上面的 cmd。FTP 上还没有这次的目录就跳过，交给下一个工作日 19:00 补。
 
 编译阶段不要把本地 `_bin` 拷进 Release 目录。
 

@@ -1,6 +1,6 @@
 # clangd 编译数据库
 
-开发仓同步结束后为七个工程准备 `compile_commands.json`，给编辑器跳转用。本任务自己不编译固件。早上 08:00 在 `SyncMcuSdkGit` 同步后执行；晚上 18:30 在 `SyncMcuSdkGitEvening` 同步和 J6B 编译之后执行。
+开发仓同步结束后为七个工程准备 `compile_commands.json`，给编辑器跳转用。本任务自己不编译固件。工作日早上 08:00 在 `SyncMcuSdkGit` 同步后执行；工作日晚上 18:30 在 `SyncMcuSdkGitEvening` 同步和 J6B 编译之后执行。
 
 ## 目录
 
